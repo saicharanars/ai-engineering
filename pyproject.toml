@@ -1,0 +1,18 @@
+[project]
+name = "ai-engineering-codespace"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "sai charan arishanapally", email = "127005659+saicharanars@users.noreply.github.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "jupyter>=1.1.1",
+    "openai>=3.76.1",
+    "python-dotenv>=1.2.5",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
