@@ -1,4 +1,5 @@
 .env
+2-rag-usecases-tech/4-math-book/output
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
